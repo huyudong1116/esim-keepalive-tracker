@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Example UK SIM",
+    "carrier": "Example Mobile",
+    "country": "GB",
+    "last_activity": "2026-12-01",
+    "window_days": 90,
+    "balance": "GBP 1.50",
+    "note": "Send one chargeable SMS before the deadline"
+  },
+  {
+    "name": "Example DE SIM",
+    "carrier": "Example Telekom",
+    "country": "DE",
+    "last_activity": "2026-06-15",
+    "window_days": 365,
+    "balance": "EUR 8.00",
+    "note": "Top up before expiry"
+  }
+]
